@@ -1,0 +1,29 @@
+# Dépendances et fichiers générés
+node_modules/
+.npm-cache/
+dist/
+coverage/
+*.log
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+
+# Données locales et documents confidentiels
+uploads/
+private-data/
+backups/
+*.dump
+*.sql.gz
+
+# Éditeurs et système
+.DS_Store
+Thumbs.db
+
+# Rapports Playwright
+test-results/
+playwright-report/

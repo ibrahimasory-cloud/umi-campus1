@@ -1,0 +1,31 @@
+{
+  "name": "mercure-campus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": "24.x",
+    "npm": "11.x"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test",
+    "check": "npm run lint && npm run format:check && npm test && npm run build",
+    "dev": "npm run dev --workspace @mercure/web",
+    "build": "npm run build --workspace @mercure/web",
+    "preview": "npm run preview --workspace @mercure/web",
+    "test:web": "npm run test:e2e --workspace @mercure/web"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.15.0",
+    "prettier": "3.10.2"
+  }
+}

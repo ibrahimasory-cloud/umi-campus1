@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="#00199b" font-family="Arial, sans-serif" font-weight="bold">
+  <title>Université Mercure International — Bruxelles - Conakry</title>
+  <circle cx="250" cy="199" r="194" fill="white" stroke="#00199b" stroke-width="4"/>
+  <defs>
+    <path id="seal" d="M188 341a155 155 0 1 1 124 0"/>
+  </defs>
+  <text font-size="41" letter-spacing="2"><textPath href="#seal" startOffset="50%" text-anchor="middle" textLength="847">UNIVERSITE MERCURE INTERNATIONAL</textPath></text>
+  <text x="247" y="244" text-anchor="middle" font-size="138" letter-spacing="-6">UMI</text>
+  <path d="M3 396q85 26 187 0v15h120v-15q102 26 187 0l-60 49 60 47H373q0 7-10 7H137q-10 0-10-7H3l60-47Z"/>
+  <text x="250" y="460" text-anchor="middle" font-size="31" fill="white">BRUXELLES - CONAKRY</text>
+</svg>
